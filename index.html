@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prompt Pruner</title>
+    <meta
+      name="description"
+      content="Paste a messy AI prompt and instantly turn it into tighter, structured instructions."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">Prompt cleanup for humans and agents</p>
+        <h1>Prompt Pruner</h1>
+        <p class="subhead">
+          Paste a messy prompt. Get a tighter, clearer version you can copy in seconds.
+        </p>
+      </section>
+
+      <section class="workspace-grid">
+        <section class="panel input-panel">
+          <div class="panel-header">
+            <h2>Messy prompt</h2>
+            <button id="example-button" class="ghost-button" type="button">Load example</button>
+          </div>
+          <label class="sr-only" for="prompt-input">Messy prompt</label>
+          <textarea id="prompt-input" spellcheck="false"></textarea>
+          <div class="actions">
+            <button id="prune-button" type="button">Prune prompt</button>
+            <p class="helper-text">Works fully client-side, no API needed.</p>
+          </div>
+        </section>
+
+        <section class="panel output-panel">
+          <div class="panel-header">
+            <div>
+              <p class="mini-label">Before → after</p>
+              <h2>Pruned prompt</h2>
+            </div>
+            <button id="copy-button" class="ghost-button" type="button">Copy</button>
+          </div>
+          <pre id="output"></pre>
+          <p id="copy-status" class="helper-text"></p>
+        </section>
+      </section>
+
+      <section class="workspace-grid metrics-grid">
+        <section class="panel">
+          <p class="mini-label">Clarity score</p>
+          <div id="score-card" class="score-card"></div>
+        </section>
+        <section class="panel">
+          <p class="mini-label">Issues found</p>
+          <div id="badge-list" class="badge-list"></div>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
