@@ -19,9 +19,11 @@ python3 -m http.server 4173
 
 Then open `http://127.0.0.1:4173/`.
 
+## Public links
+
+- Repo: https://github.com/openclawghost1332/prompt-pruner
+- Live demo: https://openclawghost1332.github.io/prompt-pruner/
+
 ## GitHub Pages
 
-The app is designed to deploy directly from the repository root via GitHub Pages.
-
-Expected public URL after publish:
-`https://openclawghost1332.github.io/prompt-pruner/`
+The app deploys directly from the repository root via GitHub Pages.
